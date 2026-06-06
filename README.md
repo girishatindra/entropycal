@@ -1,7 +1,7 @@
 # EntropyCal - Password Entropy and Breach Checker
 
 <div align="center">
-  <img width="30%" alt="logo" src="https://github.com/user-attachments/assets/fdb779ba-54e4-48ae-ba08-799fd948a333" />
+  <img width="30%" alt="logo" src="lib/logo.png" />
 </div>
 
 <div align="center">
@@ -19,6 +19,14 @@
 <br>
 <br>
 
+<div align='center'>
+
+<img  alt="demo" src="lib/entropycal-demo.gif" />
+
+</div>
+
+<br>
+<br>
 A Windows desktop application built with Python and Tkinter that calculates the Password Space Entropy of a password to estimate its strength, and checks whether it has appeared in known data breaches using the Have I Been Pwned (HIBP) API.
 
 <br>
@@ -77,7 +85,7 @@ Yes. EntropyCal uses k-anonymity to check whether the password has been breached
 ***Do I need to clone the repository or have Python installed to run it?***
 <br>
 <br>
-No. Simply download the latest executable from the releases page and run it. Python does not need to be installed or configured.
+No. Simply download the latest executable from the [releases](https://github.com/girishatindra/entropycal/releases/tag/v1.0.3) page and run it. Python does not need to be installed or configured.
 <br>
 <br>
 
@@ -145,6 +153,7 @@ At its simplest, k-anonymity is the concept of hiding in a crowd. In practice, y
 <br>
 <br>
 <hr>
+
 <br>
 
 ### Limitations — when used as the sole indicator
